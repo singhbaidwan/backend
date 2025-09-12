@@ -13,4 +13,6 @@ public interface TransactionRepository extends JpaRepository<Transaction, String
     Page<Transaction> findByCustomerIdAndTsBetweenOrderByTsDesc(String customerId, Instant from, Instant to, Pageable pageable);
 
     List<Transaction> findByIdIn(List<String> ids);
+    Page<Transaction> findByCustomerIdOrderByTsDesc(String customerId, Pageable pageable);
+
 }
