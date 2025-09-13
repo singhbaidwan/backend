@@ -1,0 +1,32 @@
+[
+  {
+    "id": "card_001",
+    "customerId": "cust_001",
+    "maskedPan": "4111-xxxx-xxxx-1234",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "card_002",
+    "customerId": "cust_001",
+    "maskedPan": "5500-xxxx-xxxx-5678",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "card_003",
+    "customerId": "cust_002",
+    "maskedPan": "4000-xxxx-xxxx-9012",
+    "status": "BLOCKED"
+  },
+  {
+    "id": "card_004",
+    "customerId": "cust_003",
+    "maskedPan": "3530-xxxx-xxxx-3456",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "card_005",
+    "customerId": "cust_004",
+    "maskedPan": "6011-xxxx-xxxx-7890",
+    "status": "FROZEN"
+  }
+]
